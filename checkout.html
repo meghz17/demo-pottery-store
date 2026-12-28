@@ -1,0 +1,47 @@
+---
+layout: store
+title: Checkout
+page_type: checkout
+---
+<h1>Checkout</h1>
+<p class="muted">Demo store — test orders only. We ask for no payment and we ship nothing.</p>
+
+<div id="checkout-empty" class="notice friendly" hidden>
+<h2>Your cart is empty.</h2>
+<p>Add a demo piece before checking out. No payment, no shipping — just a test.</p>
+<p><a class="btn btn-light" href="index.html">Browse pottery</a></p>
+</div>
+
+<div id="checkout-main">
+<form id="checkout-form" class="form-card" action="order-confirmed.html" method="get">
+<div>
+<h2>Where should we pretend to send this?</h2>
+<div class="field">
+<label for="buyer-name">Full name</label>
+<input id="buyer-name" name="name" type="text" value="Alex Example" autocomplete="name">
+</div>
+<div class="field">
+<label for="buyer-email">Email</label>
+<input id="buyer-email" name="email" type="email" value="alex.example@example.com" autocomplete="email">
+</div>
+<div class="field">
+<label for="buyer-address">Address</label>
+<textarea id="buyer-address" name="address" rows="3">123 Example Street, Testville, OR 00000</textarea>
+</div>
+<p><button class="btn" type="submit">Place test order</button></p>
+<p class="muted">No payment fields — this demo never asks for payment.</p>
+</div>
+<div>
+<div class="summary">
+<h2>Order summary</h2>
+<div id="checkout-summary"></div>
+<div class="summary-total">
+<span>Total</span>
+<span id="checkout-total">$0.00</span>
+</div>
+</div>
+</div>
+</form>
+</div>
+
+<p style="margin-top: 20px;"><a href="cart.html">&larr; Back to cart</a></p>

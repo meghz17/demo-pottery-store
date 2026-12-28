@@ -1,0 +1,40 @@
+<html lang="en" data-page="{{ page.page_type }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} - {{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="assets/store.css">
+<script src="assets/store.js"></script>
+</head>
+<body class="receipt-body">
+<div class="demo-banner">
+Demo store — test orders only. No payment needed. We ship nothing.
+</div>
+<header class="site-header receipt-header">
+<div class="wrap header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark" aria-hidden="true">◍</span>
+<span class="brand-text">
+<span class="brand-name">{{ site.title }}</span>
+<span class="brand-sub">Order receipt</span>
+</span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="index.html">Back to shop</a>
+<a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+</nav>
+</div>
+</header>
+<main class="wrap receipt-main">
+{{ content }}
+</main>
+<footer class="site-footer">
+<div class="wrap footer-inner">
+<p><strong>{{ site.title }}</strong> — a demo shop for handmade pottery.</p>
+<p>Test orders only. We ask for no payment and we ship nothing.</p>
+<p class="muted">Keep this page for your records. Nothing will ship.</p>
+</div>
+</footer>
+</body>
+</html>
